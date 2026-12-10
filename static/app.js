@@ -39,7 +39,7 @@ async function boot() {
         ? "reader: local OCR"
         : "reader: bundled scans";
     $("#readerChip").textContent = reader;
-    $("#readerChip").classList.add(cfg.capabilities.vision || cfg.capabilities.local_ocr ? "ok" : "");
+    $("#readerChip").classList.toggle("ok", Boolean(cfg.capabilities.vision || cfg.capabilities.local_ocr));
     const tw = $("#twilioChip");
     tw.textContent = cfg.twilio.configured ? `twilio: ${cfg.twilio.number}` : "twilio: 시뮬레이션";
     tw.classList.add(cfg.twilio.configured ? "ok" : "warn");
