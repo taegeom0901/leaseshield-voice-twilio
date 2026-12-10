@@ -4,8 +4,8 @@
 
 **Unlike passive PDF-summary tools, it does not stop at explaining the clause — it negotiates it on a call, with the statute in hand and the landlord's own words on the record.**
 
-**Live demo:** _to be filled after the Render deploy — `https://<service>.onrender.com`_
-**Call:** _to be filled once the Twilio number is attached — `+1 …`_
+**Live demo:** https://leaseshield-voice-twilio.onrender.com
+**Call:** _no Twilio number attached yet — the dashboard runs the same ConversationRelay session, and a real number is one env var away_
 
 Built for the **Twilio Voice AI Hackathon — Track 1: The Voice AI Agent**
 (Twilio ConversationRelay). Global rental contracts, one phone call, one
@@ -294,10 +294,13 @@ so open the URL once before a judging session. The build installs the optional
 local OCR/PDF readers too; without them the bundled scans still work and
 `/api/config` says so.
 
-After the first successful deploy, put the service URL on the **Live demo** line at
-the top of this README and the Twilio number on the **Call** line.
+The live instance above runs this blueprint (free plan, health check `/api/health`) and reports
+`local_ocr: false`: Render's native Python runtime has no libGL/libgomp for OpenCV, so the six
+bundled scans and PDF text (PyMuPDF) are the working readers there. A photo of your own lease
+needs a vision key, or the Dockerfile on a host that can install those libraries. It sleeps after
+15 idle minutes, so the first visit of a session takes ~30 s to wake.
 
-Measured on Python 3.12: 130 MB resident when idle, ~215 MB after a local-OCR scan, 5 s for a phone
+Measured with the OCR libraries installed (Python 3.12): 130 MB resident when idle, ~215 MB after a
 photo of a Korean lease. The free instance stays inside 512 MB; if the OCR build feels heavy, install
 only `requirements.txt` — bundled scans and PDF text still work, and `/api/config` reports it.
 
