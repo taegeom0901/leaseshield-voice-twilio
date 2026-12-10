@@ -292,7 +292,7 @@ docker build -t leaseshield . && docker run -p 8080:8080 leaseshield
 ## Tests
 
 ```bash
-python3 -m unittest discover -t . -s tests     # 148 tests
+python3 -m unittest discover -t . -s tests     # 149 tests
 python3 tools/verify_flow.py                    # headless Chromium, 0 console errors
 ```
 

@@ -89,6 +89,30 @@ class ApiTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(body["analysis"]["jurisdiction"]["id"], "us-ca")
         self.assertTrue(body["scan"]["page_url"].startswith("/assets/samples/"))
 
+    async def test_pdf_upload_is_read_by_text_extraction(self):
+        import pymupdf
+
+        doc = pymupdf.open()
+        page = doc.new_page()
+        page.insert_text(
+            (50, 70),
+            "RESIDENTIAL LEASE\n\n1. RENT. Tenant pays $2,400 monthly.\n"
+            "2. REPAIRS. Tenant shall be responsible for all repairs and maintenance,\n"
+            "   including plumbing and heating.\n"
+            "3. ENTRY. Landlord may enter the apartment at any time without prior notice.",
+            fontsize=11,
+        )
+        data = doc.tobytes()
+        form = __import__("aiohttp").FormData()
+        form.add_field("file", data, filename="lease.pdf", content_type="application/pdf")
+        form.add_field("preset", "us-nyc")
+        resp = await self.client.post("/api/scan", data=form)
+        body = await resp.json()
+        self.assertTrue(body["ok"], body)
+        self.assertEqual(body["scan"]["source"], "pdf-text")
+        rules = {f["rule_id"] for f in body["analysis"]["findings"]}
+        self.assertIn("us-nyc.repair-shift", rules)
+
     async def test_scan_of_a_new_photo_uses_local_ocr(self):
         from src import ocr as OCR
 
