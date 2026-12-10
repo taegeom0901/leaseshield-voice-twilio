@@ -5,7 +5,7 @@
 **Unlike passive PDF-summary tools, it does not stop at explaining the clause — it negotiates it on a call, with the statute in hand and the landlord's own words on the record.**
 
 **Live demo:** https://leaseshield-voice-twilio.onrender.com
-**Call:** _no Twilio number attached yet — the dashboard runs the same ConversationRelay session, and a real number is one env var away_
+**Call:** +1 737-250-8034 — _Twilio number attached, webhook wired to `/twiml/inbound` (GET+POST). Live-call testing is waiting on Twilio credit (as of 2026-12-10); until it lands, the dashboard runs the same ConversationRelay session._
 
 Built for the **Twilio Voice AI Hackathon — Track 1: The Voice AI Agent**
 (Twilio ConversationRelay). Global rental contracts, one phone call, one

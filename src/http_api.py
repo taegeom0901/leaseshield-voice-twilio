@@ -11,8 +11,8 @@ Routes
   POST /api/sessions/{id}/call    run the whole simulated call in one request
   POST /api/sessions/{id}/end     close the call and build the addendum
   GET  /api/sessions/{id}         session state
-  GET  /twiml/outbound            TwiML for an outbound call (ConversationRelay)
-  GET  /twiml/inbound             TwiML for an inbound call
+  GET|POST /twiml/outbound        TwiML for an outbound call (ConversationRelay)
+  GET|POST /twiml/inbound         TwiML for an inbound call
   POST /api/call                  place a real Twilio call (needs credentials)
   GET  /ws/conversation           ConversationRelay WebSocket
 """
@@ -605,7 +605,7 @@ async def twiml_outbound(request: web.Request) -> web.Response:
     session["lang"] = lang if lang in LANGS else session["lang"]
     base = base_url(request)
     xml = AG.build_twiml_for_call(base, session, welcome=None)
-    return web.Response(text=xml, content_type="application/xml")
+    return web.Response(text=xml, content_type="text/xml")
 
 
 async def twiml_inbound(request: web.Request) -> web.Response:
@@ -618,7 +618,7 @@ async def twiml_inbound(request: web.Request) -> web.Response:
     welcome = AG.inbound_welcome(session["lang"], len(session["plans"]))
     base = base_url(request)
     xml = AG.build_twiml_for_call(base, session, welcome=welcome)
-    return web.Response(text=xml, content_type="application/xml")
+    return web.Response(text=xml, content_type="text/xml")
 
 
 async def api_call(request: web.Request) -> web.Response:
@@ -827,8 +827,11 @@ def create_app() -> web.Application:
     app.router.add_get("/api/sessions/{id}/addendum", api_addendum)
     app.router.add_post("/api/call", api_call)
     app.router.add_post("/api/twilio/status", api_twilio_status)
-    app.router.add_get("/twiml/outbound", twiml_outbound)
-    app.router.add_get("/twiml/inbound", twiml_inbound)
+    # Twilio fetches TwiML with POST by default, so both verbs answer with the same TwiML
+    # (GET stays for browsers and manual checks). Registering only GET answered 405 to Twilio.
+    for path, handler in (("/twiml/outbound", twiml_outbound), ("/twiml/inbound", twiml_inbound)):
+        app.router.add_get(path, handler)
+        app.router.add_post(path, handler)
     app.router.add_get("/ws/conversation", ws_conversation)
     app.router.add_get("/favicon.svg", favicon)
     app.router.add_get("/favicon.ico", favicon)
