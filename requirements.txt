@@ -1,0 +1,3 @@
+# Core: the HTTP + WebSocket server and TwiML. Nothing else is required for
+# the full offline demo (bundled scans, analysis, voice call, addendum).
+aiohttp>=3.9,<4

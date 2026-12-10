@@ -1,0 +1,1635 @@
+{
+ "generated_by": "tools/make_samples.py",
+ "page": [
+  1240,
+  1754
+ ],
+ "samples": [
+  {
+   "id": "kr-jeonse-gangneung",
+   "preset": "kr",
+   "lang": "ko",
+   "label": "전세 1억 · 강릉 교동 (외국인 거주)",
+   "label_en": "Jeonse ₩100M · Gangneung (foreign tenant)",
+   "file": "kr-jeonse-gangneung.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 338025,
+   "sha256": "06387ba4d96c4c3f86cd29ba6a4e27ddfd41cbf71639b5223324be174be3521d",
+   "text": "임대인: 김○수 (820101-1○○○○○○) 임차인: A. NOVAK (외국인등록번호\n000000-0000000)\n보증금 금 일억 원정(₩100,000,000) 월 차임 금 오십만 원정(₩500,000)\n계약기간: 2027년 1월 1일 ~ 2027년 12월 31일 (12개월)\n제1조 (목적) 임대인은 위 부동산을 임차인에게 주거용으로 임대하고, 임차인은 이를 인도받아\n사용·수익한다.\n제2조 (차임) 월 차임은 금 500,000원으로 하며 매월 1일까지 임대인 계좌로 지급한다. 지급이\n지체되는 경우 월 3%의 연체료를 가산한다.\n제3조 (보증금의 반환) 보증금은 임대차 종료 시 반환한다. 임대인은 반환의 시기와 방법을\n별도로 정하지 아니하며, 임차인은 이에 이의를 제기하지 않는다.\n제4조 (수선 및 관리) 임대차기간 중 발생하는 모든 수리비, 배관·보일러·누수·곰팡이 등 시설의\n하자 보수비는 임차인이 전액 부담한다. 관리비와 수선충당금은 별도로 임차인이 부담한다.\n제5조 (원상복구) 임차인은 퇴거 시 도배·장판 및 모든 시설을 신규로 교체하여 원상복구하여야\n하며, 이를 이행하지 아니하는 경우 그 비용을 보증금에서 전액 공제한다.\n제6조 (전입신고·확정일자) 임차인은 전입신고 및 확정일자에 관하여 임대인의 협조가 필요한\n경우 임대인이 지정하는 일정에 따라야 한다.\n제7조 (해지 및 위약금) 임차인이 중도 해지하는 경우 2개월분 차임 상당의 위약금을 지급하고\n보증금은 반환받지 못한다. 임대인은 언제든지 계약을 해지할 수 있다.\n제8조 (출입 및 점검) 임대인은 사전 통지 없이 임차 주택에 출입하여 점검할 수 있다.\n제9조 (반려동물) 임차인은 반려동물을 사육할 수 없으며, 위반 시 즉시 계약이 해지되고\n보증금은 몰수된다.\n제10조 (고지의무) 임대인은 근저당권 설정 여부 및 전세보증금 반환보증 가입 여부를 고지하지\n아니하며, 임차인은 이에 관하여 이의를 제기하지 아니한다.\n제11조 (갱신) 갱신 시 임대인은 시세에 따라 차임을 인상할 수 있으며 임차인은 이를 수락한다.\n제12조 (비용) 분쟁 발생 시 중개보수 및 소송비용은 임차인이 부담한다.\n2026년 12월 8일\n임대인 (인) ____________________ 임차인 (서명) ____________________",
+   "lines": [
+    {
+     "text": "임대인: 김○수 (820101-1○○○○○○) 임차인: A. NOVAK (외국인등록번호",
+     "bbox": [
+      96,
+      200,
+      969,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "000000-0000000)",
+     "bbox": [
+      96,
+      245,
+      296,
+      284
+     ],
+     "clause": null
+    },
+    {
+     "text": "보증금 금 일억 원정(₩100,000,000) 월 차임 금 오십만 원정(₩500,000)",
+     "bbox": [
+      96,
+      296,
+      877,
+      335
+     ],
+     "clause": null
+    },
+    {
+     "text": "계약기간: 2027년 1월 1일 ~ 2027년 12월 31일 (12개월)",
+     "bbox": [
+      96,
+      347,
+      714,
+      386
+     ],
+     "clause": null
+    },
+    {
+     "text": "제1조 (목적) 임대인은 위 부동산을 임차인에게 주거용으로 임대하고, 임차인은 이를 인도받아",
+     "bbox": [
+      96,
+      398,
+      1130,
+      437
+     ],
+     "clause": 1
+    },
+    {
+     "text": "사용·수익한다.",
+     "bbox": [
+      96,
+      443,
+      264,
+      482
+     ],
+     "clause": 1
+    },
+    {
+     "text": "제2조 (차임) 월 차임은 금 500,000원으로 하며 매월 1일까지 임대인 계좌로 지급한다. 지급이",
+     "bbox": [
+      96,
+      494,
+      1128,
+      533
+     ],
+     "clause": 2
+    },
+    {
+     "text": "지체되는 경우 월 3%의 연체료를 가산한다.",
+     "bbox": [
+      96,
+      539,
+      578,
+      578
+     ],
+     "clause": 2
+    },
+    {
+     "text": "제3조 (보증금의 반환) 보증금은 임대차 종료 시 반환한다. 임대인은 반환의 시기와 방법을",
+     "bbox": [
+      96,
+      590,
+      1089,
+      629
+     ],
+     "clause": 3
+    },
+    {
+     "text": "별도로 정하지 아니하며, 임차인은 이에 이의를 제기하지 않는다.",
+     "bbox": [
+      96,
+      635,
+      813,
+      674
+     ],
+     "clause": 3
+    },
+    {
+     "text": "제4조 (수선 및 관리) 임대차기간 중 발생하는 모든 수리비, 배관·보일러·누수·곰팡이 등 시설의",
+     "bbox": [
+      96,
+      686,
+      1141,
+      725
+     ],
+     "clause": 4
+    },
+    {
+     "text": "하자 보수비는 임차인이 전액 부담한다. 관리비와 수선충당금은 별도로 임차인이 부담한다.",
+     "bbox": [
+      96,
+      731,
+      1102,
+      770
+     ],
+     "clause": 4
+    },
+    {
+     "text": "제5조 (원상복구) 임차인은 퇴거 시 도배·장판 및 모든 시설을 신규로 교체하여 원상복구하여야",
+     "bbox": [
+      96,
+      782,
+      1140,
+      821
+     ],
+     "clause": 5
+    },
+    {
+     "text": "하며, 이를 이행하지 아니하는 경우 그 비용을 보증금에서 전액 공제한다.",
+     "bbox": [
+      96,
+      827,
+      902,
+      866
+     ],
+     "clause": 5
+    },
+    {
+     "text": "제6조 (전입신고·확정일자) 임차인은 전입신고 및 확정일자에 관하여 임대인의 협조가 필요한",
+     "bbox": [
+      96,
+      878,
+      1126,
+      917
+     ],
+     "clause": 6
+    },
+    {
+     "text": "경우 임대인이 지정하는 일정에 따라야 한다.",
+     "bbox": [
+      96,
+      923,
+      590,
+      962
+     ],
+     "clause": 6
+    },
+    {
+     "text": "제7조 (해지 및 위약금) 임차인이 중도 해지하는 경우 2개월분 차임 상당의 위약금을 지급하고",
+     "bbox": [
+      96,
+      974,
+      1127,
+      1013
+     ],
+     "clause": 7
+    },
+    {
+     "text": "보증금은 반환받지 못한다. 임대인은 언제든지 계약을 해지할 수 있다.",
+     "bbox": [
+      96,
+      1019,
+      870,
+      1058
+     ],
+     "clause": 7
+    },
+    {
+     "text": "제8조 (출입 및 점검) 임대인은 사전 통지 없이 임차 주택에 출입하여 점검할 수 있다.",
+     "bbox": [
+      96,
+      1070,
+      1029,
+      1109
+     ],
+     "clause": 8
+    },
+    {
+     "text": "제9조 (반려동물) 임차인은 반려동물을 사육할 수 없으며, 위반 시 즉시 계약이 해지되고",
+     "bbox": [
+      96,
+      1121,
+      1065,
+      1160
+     ],
+     "clause": 9
+    },
+    {
+     "text": "보증금은 몰수된다.",
+     "bbox": [
+      96,
+      1166,
+      312,
+      1205
+     ],
+     "clause": 9
+    },
+    {
+     "text": "제10조 (고지의무) 임대인은 근저당권 설정 여부 및 전세보증금 반환보증 가입 여부를 고지하지",
+     "bbox": [
+      96,
+      1217,
+      1142,
+      1256
+     ],
+     "clause": 10
+    },
+    {
+     "text": "아니하며, 임차인은 이에 관하여 이의를 제기하지 아니한다.",
+     "bbox": [
+      96,
+      1262,
+      756,
+      1301
+     ],
+     "clause": 10
+    },
+    {
+     "text": "제11조 (갱신) 갱신 시 임대인은 시세에 따라 차임을 인상할 수 있으며 임차인은 이를 수락한다.",
+     "bbox": [
+      96,
+      1313,
+      1138,
+      1352
+     ],
+     "clause": 11
+    },
+    {
+     "text": "제12조 (비용) 분쟁 발생 시 중개보수 및 소송비용은 임차인이 부담한다.",
+     "bbox": [
+      96,
+      1364,
+      888,
+      1403
+     ],
+     "clause": 12
+    },
+    {
+     "text": "2026년 12월 8일",
+     "bbox": [
+      96,
+      1415,
+      286,
+      1454
+     ],
+     "clause": null
+    },
+    {
+     "text": "임대인 (인) ____________________ 임차인 (서명) ____________________",
+     "bbox": [
+      96,
+      1466,
+      992,
+      1505
+     ],
+     "clause": null
+    }
+   ]
+  },
+  {
+   "id": "us-nyc-studio",
+   "preset": "us-nyc",
+   "lang": "en",
+   "label": "NYC studio · international student",
+   "label_en": "NYC studio · international student",
+   "file": "us-nyc-studio.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 327774,
+   "sha256": "ed2feb07ea3dec836769fa60e8d811a03cf62db7a84ba7ce8642ae093c904b00",
+   "text": "Landlord: KIPS BAY HOLDINGS LLC Tenant: M. OKAFOR (F-1 visa)\nTerm: 12 months, commencing February 1, 2027 Rent: $2,850 per month\n1. RENT. Tenant shall pay rent on the first day of each month. A late charge of $150 is due if rent\nis not received within two days of the due date.\n2. SECURITY DEPOSIT. Tenant shall deposit $5,700 with Landlord. The deposit is\nnon-refundable and may be retained for any damage, cleaning or unpaid rent. No itemization or\nreturn deadline applies.\n3. REPAIRS. Tenant shall be responsible for all repairs and maintenance in the apartment,\nincluding plumbing, heating and appliances. Tenant shall not withhold rent for any reason.\n4. ENTRY. Landlord or its agent may enter the apartment at any time without prior notice to\ninspect or show the premises.\n5. SUBLETTING. Tenant may not sublet or assign the apartment under any circumstances. Any\nguest staying more than three consecutive nights requires written approval.\n6. EARLY TERMINATION. Tenant may terminate only by written notice at least 90 days before\nthe move-out date and shall pay a penalty equal to two months' rent.\n7. HOLDOVER. If Tenant remains after expiration, Tenant shall pay double rent for each month\nof holdover.\n8. LIABILITY. Landlord shall not be liable for any injury, loss or damage in the apartment or\nbuilding, whether caused by Landlord's negligence or otherwise. Tenant waives all claims.\n9. ATTORNEY FEES. In any dispute, Tenant shall pay Landlord's reasonable attorney fees, expert\nfees and court costs.\n10. PETS. No pets of any kind. Landlord may terminate this lease immediately upon discovery of a\npet.\n11. CONDITION. Tenant accepts the apartment \"as is\" and waives any claim that the apartment is\nnot habitable.\n12. RENT INCREASE. Landlord may increase rent at any time upon thirty (30) days' notice.\n13. GOVERNING LAW. This agreement is governed by the laws of the State of New York.\nSigned: ______________________ (Landlord) ______________________ (Tenant)\nDate: December 8, 2026",
+   "lines": [
+    {
+     "text": "Landlord: KIPS BAY HOLDINGS LLC Tenant: M. OKAFOR (F-1 visa)",
+     "bbox": [
+      96,
+      200,
+      868,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "Term: 12 months, commencing February 1, 2027 Rent: $2,850 per month",
+     "bbox": [
+      96,
+      251,
+      868,
+      290
+     ],
+     "clause": null
+    },
+    {
+     "text": "1. RENT. Tenant shall pay rent on the first day of each month. A late charge of $150 is due if rent",
+     "bbox": [
+      96,
+      302,
+      1134,
+      341
+     ],
+     "clause": 1
+    },
+    {
+     "text": "is not received within two days of the due date.",
+     "bbox": [
+      96,
+      347,
+      595,
+      386
+     ],
+     "clause": 1
+    },
+    {
+     "text": "2. SECURITY DEPOSIT. Tenant shall deposit $5,700 with Landlord. The deposit is",
+     "bbox": [
+      96,
+      398,
+      984,
+      437
+     ],
+     "clause": 2
+    },
+    {
+     "text": "non-refundable and may be retained for any damage, cleaning or unpaid rent. No itemization or",
+     "bbox": [
+      96,
+      443,
+      1107,
+      482
+     ],
+     "clause": 2
+    },
+    {
+     "text": "return deadline applies.",
+     "bbox": [
+      96,
+      488,
+      343,
+      527
+     ],
+     "clause": 2
+    },
+    {
+     "text": "3. REPAIRS. Tenant shall be responsible for all repairs and maintenance in the apartment,",
+     "bbox": [
+      96,
+      539,
+      1049,
+      578
+     ],
+     "clause": 3
+    },
+    {
+     "text": "including plumbing, heating and appliances. Tenant shall not withhold rent for any reason.",
+     "bbox": [
+      96,
+      584,
+      1049,
+      623
+     ],
+     "clause": 3
+    },
+    {
+     "text": "4. ENTRY. Landlord or its agent may enter the apartment at any time without prior notice to",
+     "bbox": [
+      96,
+      635,
+      1072,
+      674
+     ],
+     "clause": 4
+    },
+    {
+     "text": "inspect or show the premises.",
+     "bbox": [
+      96,
+      680,
+      407,
+      719
+     ],
+     "clause": 4
+    },
+    {
+     "text": "5. SUBLETTING. Tenant may not sublet or assign the apartment under any circumstances. Any",
+     "bbox": [
+      96,
+      731,
+      1110,
+      770
+     ],
+     "clause": 5
+    },
+    {
+     "text": "guest staying more than three consecutive nights requires written approval.",
+     "bbox": [
+      96,
+      776,
+      886,
+      815
+     ],
+     "clause": 5
+    },
+    {
+     "text": "6. EARLY TERMINATION. Tenant may terminate only by written notice at least 90 days before",
+     "bbox": [
+      96,
+      827,
+      1125,
+      866
+     ],
+     "clause": 6
+    },
+    {
+     "text": "the move-out date and shall pay a penalty equal to two months' rent.",
+     "bbox": [
+      96,
+      872,
+      815,
+      911
+     ],
+     "clause": 6
+    },
+    {
+     "text": "7. HOLDOVER. If Tenant remains after expiration, Tenant shall pay double rent for each month",
+     "bbox": [
+      96,
+      923,
+      1118,
+      962
+     ],
+     "clause": 7
+    },
+    {
+     "text": "of holdover.",
+     "bbox": [
+      96,
+      968,
+      224,
+      1007
+     ],
+     "clause": 7
+    },
+    {
+     "text": "8. LIABILITY. Landlord shall not be liable for any injury, loss or damage in the apartment or",
+     "bbox": [
+      96,
+      1019,
+      1086,
+      1058
+     ],
+     "clause": 8
+    },
+    {
+     "text": "building, whether caused by Landlord's negligence or otherwise. Tenant waives all claims.",
+     "bbox": [
+      96,
+      1064,
+      1051,
+      1103
+     ],
+     "clause": 8
+    },
+    {
+     "text": "9. ATTORNEY FEES. In any dispute, Tenant shall pay Landlord's reasonable attorney fees, expert",
+     "bbox": [
+      96,
+      1115,
+      1142,
+      1154
+     ],
+     "clause": 9
+    },
+    {
+     "text": "fees and court costs.",
+     "bbox": [
+      96,
+      1160,
+      311,
+      1199
+     ],
+     "clause": 9
+    },
+    {
+     "text": "10. PETS. No pets of any kind. Landlord may terminate this lease immediately upon discovery of a",
+     "bbox": [
+      96,
+      1211,
+      1143,
+      1250
+     ],
+     "clause": 10
+    },
+    {
+     "text": "pet.",
+     "bbox": [
+      96,
+      1256,
+      135,
+      1295
+     ],
+     "clause": 10
+    },
+    {
+     "text": "11. CONDITION. Tenant accepts the apartment \"as is\" and waives any claim that the apartment is",
+     "bbox": [
+      96,
+      1307,
+      1135,
+      1346
+     ],
+     "clause": 11
+    },
+    {
+     "text": "not habitable.",
+     "bbox": [
+      96,
+      1352,
+      239,
+      1391
+     ],
+     "clause": 11
+    },
+    {
+     "text": "12. RENT INCREASE. Landlord may increase rent at any time upon thirty (30) days' notice.",
+     "bbox": [
+      96,
+      1403,
+      1077,
+      1442
+     ],
+     "clause": 12
+    },
+    {
+     "text": "13. GOVERNING LAW. This agreement is governed by the laws of the State of New York.",
+     "bbox": [
+      96,
+      1454,
+      1072,
+      1493
+     ],
+     "clause": 13
+    },
+    {
+     "text": "Signed: ______________________ (Landlord) ______________________ (Tenant)",
+     "bbox": [
+      96,
+      1505,
+      979,
+      1544
+     ],
+     "clause": null
+    },
+    {
+     "text": "Date: December 8, 2026",
+     "bbox": [
+      96,
+      1556,
+      355,
+      1595
+     ],
+     "clause": null
+    }
+   ]
+  },
+  {
+   "id": "us-ca-shared",
+   "preset": "us-ca",
+   "lang": "en",
+   "label": "Los Angeles 1-bed · shared lease",
+   "label_en": "Los Angeles 1-bed · shared lease",
+   "file": "us-ca-shared.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 303529,
+   "sha256": "5d7882416d19c4d80c3caae495f65c9ccdb3f066561f3f4d9bc4447519043073",
+   "text": "Landlord: SAWTELLE 12 LP Tenants: J. PARK, L. MEYER Term: 12 months from March 1,\n2027\nRent: $2,400 per month Parking space: one (1), included\n1. SECURITY DEPOSIT. Tenant shall pay a security deposit of $7,200 (three months' rent). The\ndeposit is non-refundable and may be applied to cleaning, painting, carpet replacement or unpaid\nrent at Landlord's sole discretion. Any refund will be made within 60 days of move-out.\n2. MAINTENANCE. Tenant is responsible for all repairs, including plumbing, electrical, heating\nand appliance repair, except structural repairs. Tenant accepts the unit \"as is\" and waives the\nimplied warranty of habitability.\n3. ENTRY. Landlord may enter the unit at any time without notice to inspect, repair or show the\nunit.\n4. DEDUCTIONS. At move-out Tenant shall pay for replacement of carpet and full repainting, in\naddition to ordinary wear and tear.\n5. LATE FEES. A late fee of $200 is due on the second day of delinquency, plus $25 for each\nadditional day rent remains unpaid.\n6. RENT INCREASES. Landlord may increase rent by any amount with thirty (30) days' notice.\n7. ATTORNEY FEES. In any action arising from this lease, Tenant shall pay Landlord's attorney\nfees and costs.\n8. SUBLETTING. Tenant may not sublet or assign the unit under any circumstances.\n9. MOLD. Tenant acknowledges that the unit may contain mold and waives all claims relating\nthereto.\n10. PETS. No pets. Landlord may terminate immediately upon discovery of a pet.\n11. UTILITIES. Tenant pays water, gas and electricity. Landlord pays nothing.\n12. NOTICES. Notices may be delivered by email or by posting on the door.\nExecuted at Los Angeles, California on December 8, 2026.\nLandlord: ______________________ Tenant: ______________________",
+   "lines": [
+    {
+     "text": "Landlord: SAWTELLE 12 LP Tenants: J. PARK, L. MEYER Term: 12 months from March 1,",
+     "bbox": [
+      96,
+      200,
+      1093,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "2027",
+     "bbox": [
+      96,
+      245,
+      148,
+      284
+     ],
+     "clause": null
+    },
+    {
+     "text": "Rent: $2,400 per month Parking space: one (1), included",
+     "bbox": [
+      96,
+      296,
+      693,
+      335
+     ],
+     "clause": null
+    },
+    {
+     "text": "1. SECURITY DEPOSIT. Tenant shall pay a security deposit of $7,200 (three months' rent). The",
+     "bbox": [
+      96,
+      347,
+      1119,
+      386
+     ],
+     "clause": 1
+    },
+    {
+     "text": "deposit is non-refundable and may be applied to cleaning, painting, carpet replacement or unpaid",
+     "bbox": [
+      96,
+      392,
+      1120,
+      431
+     ],
+     "clause": 1
+    },
+    {
+     "text": "rent at Landlord's sole discretion. Any refund will be made within 60 days of move-out.",
+     "bbox": [
+      96,
+      437,
+      1021,
+      476
+     ],
+     "clause": 1
+    },
+    {
+     "text": "2. MAINTENANCE. Tenant is responsible for all repairs, including plumbing, electrical, heating",
+     "bbox": [
+      96,
+      488,
+      1121,
+      527
+     ],
+     "clause": 2
+    },
+    {
+     "text": "and appliance repair, except structural repairs. Tenant accepts the unit \"as is\" and waives the",
+     "bbox": [
+      96,
+      533,
+      1075,
+      572
+     ],
+     "clause": 2
+    },
+    {
+     "text": "implied warranty of habitability.",
+     "bbox": [
+      96,
+      578,
+      436,
+      617
+     ],
+     "clause": 2
+    },
+    {
+     "text": "3. ENTRY. Landlord may enter the unit at any time without notice to inspect, repair or show the",
+     "bbox": [
+      96,
+      629,
+      1112,
+      668
+     ],
+     "clause": 3
+    },
+    {
+     "text": "unit.",
+     "bbox": [
+      96,
+      674,
+      143,
+      713
+     ],
+     "clause": 3
+    },
+    {
+     "text": "4. DEDUCTIONS. At move-out Tenant shall pay for replacement of carpet and full repainting, in",
+     "bbox": [
+      96,
+      725,
+      1127,
+      764
+     ],
+     "clause": 4
+    },
+    {
+     "text": "addition to ordinary wear and tear.",
+     "bbox": [
+      96,
+      770,
+      461,
+      809
+     ],
+     "clause": 4
+    },
+    {
+     "text": "5. LATE FEES. A late fee of $200 is due on the second day of delinquency, plus $25 for each",
+     "bbox": [
+      96,
+      821,
+      1089,
+      860
+     ],
+     "clause": 5
+    },
+    {
+     "text": "additional day rent remains unpaid.",
+     "bbox": [
+      96,
+      866,
+      468,
+      905
+     ],
+     "clause": 5
+    },
+    {
+     "text": "6. RENT INCREASES. Landlord may increase rent by any amount with thirty (30) days' notice.",
+     "bbox": [
+      96,
+      917,
+      1111,
+      956
+     ],
+     "clause": 6
+    },
+    {
+     "text": "7. ATTORNEY FEES. In any action arising from this lease, Tenant shall pay Landlord's attorney",
+     "bbox": [
+      96,
+      968,
+      1121,
+      1007
+     ],
+     "clause": 7
+    },
+    {
+     "text": "fees and costs.",
+     "bbox": [
+      96,
+      1013,
+      250,
+      1052
+     ],
+     "clause": 7
+    },
+    {
+     "text": "8. SUBLETTING. Tenant may not sublet or assign the unit under any circumstances.",
+     "bbox": [
+      96,
+      1064,
+      993,
+      1103
+     ],
+     "clause": 8
+    },
+    {
+     "text": "9. MOLD. Tenant acknowledges that the unit may contain mold and waives all claims relating",
+     "bbox": [
+      96,
+      1115,
+      1090,
+      1154
+     ],
+     "clause": 9
+    },
+    {
+     "text": "thereto.",
+     "bbox": [
+      96,
+      1160,
+      176,
+      1199
+     ],
+     "clause": 9
+    },
+    {
+     "text": "10. PETS. No pets. Landlord may terminate immediately upon discovery of a pet.",
+     "bbox": [
+      96,
+      1211,
+      958,
+      1250
+     ],
+     "clause": 10
+    },
+    {
+     "text": "11. UTILITIES. Tenant pays water, gas and electricity. Landlord pays nothing.",
+     "bbox": [
+      96,
+      1262,
+      931,
+      1301
+     ],
+     "clause": 11
+    },
+    {
+     "text": "12. NOTICES. Notices may be delivered by email or by posting on the door.",
+     "bbox": [
+      96,
+      1313,
+      905,
+      1352
+     ],
+     "clause": 12
+    },
+    {
+     "text": "Executed at Los Angeles, California on December 8, 2026.",
+     "bbox": [
+      96,
+      1364,
+      720,
+      1403
+     ],
+     "clause": null
+    },
+    {
+     "text": "Landlord: ______________________ Tenant: ______________________",
+     "bbox": [
+      96,
+      1415,
+      871,
+      1454
+     ],
+     "clause": null
+    }
+   ]
+  },
+  {
+   "id": "uk-london-ast",
+   "preset": "uk-london",
+   "lang": "en",
+   "label": "London AST · 6-week deposit",
+   "label_en": "London AST · 6-week deposit",
+   "file": "uk-london-ast.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 320739,
+   "sha256": "84b5596f73ffa673b25405f476ff70bbbe2d5a9224860bfaff5ad46e7860526d",
+   "text": "Landlord: BETHNAL GREEN PROPERTIES LTD Tenant: S. HUSSAIN Term: 12 months from 1\nFebruary 2027\nRent: £1,950 per calendar month, payable in advance\n1. DEPOSIT. The Tenant shall pay a deposit of £5,850 (six weeks' rent). The deposit will be held\nby the Landlord and is partly non-refundable (£600 will be retained for professional cleaning). The\ndeposit need not be registered with a tenancy deposit scheme.\n2. FEES. The Tenant shall pay an administration fee of £180, a referencing fee of £95 and an\ninventory fee of £120 on signing. A renewal fee of £90 is payable at renewal.\n3. REPAIRS. The Tenant is responsible for all minor and major repairs, including all appliances,\nplumbing and the boiler, up to a maximum of £500 per item.\n4. ENTRY. The Landlord may enter the property at any time and without notice for inspection,\nrepairs or viewings.\n5. CERTIFICATES. The Landlord confirms that no gas safety certificate, EPC or EICR will be\nprovided, as the Tenant arranges these directly.\n6. BREAK CLAUSE. The Tenant may break the tenancy after six months on two months' written\nnotice and payment of a break fee equal to two months' rent. The Landlord may break at any time\non seven days' notice.\n7. RENT INCREASES. The Landlord may increase the rent by 8% on each anniversary of the\ntenancy.\n8. SUBLETTING. Subletting is strictly prohibited. The Tenant may not take in a lodger.\n9. END OF TENANCY. The Tenant shall pay the full cost of redecoration on vacating, whether or\nnot the decoration has been damaged.\n10. COUNCIL TAX. The Tenant is liable for council tax, water, gas and electricity.\n11. PETS. No pets without the Landlord's consent, which may be withheld at the Landlord's\nabsolute discretion.\n12. NOTICES. Notices to the Tenant may be served by email or by posting on the door.\n13. GOVERNING LAW. This tenancy is governed by the laws of England and Wales.\nSigned by the Landlord: ____________________ Signed by the Tenant: ____________________",
+   "lines": [
+    {
+     "text": "Landlord: BETHNAL GREEN PROPERTIES LTD Tenant: S. HUSSAIN Term: 12 months from 1",
+     "bbox": [
+      96,
+      200,
+      1138,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "February 2027",
+     "bbox": [
+      96,
+      245,
+      250,
+      284
+     ],
+     "clause": null
+    },
+    {
+     "text": "Rent: £1,950 per calendar month, payable in advance",
+     "bbox": [
+      96,
+      296,
+      659,
+      335
+     ],
+     "clause": null
+    },
+    {
+     "text": "1. DEPOSIT. The Tenant shall pay a deposit of £5,850 (six weeks' rent). The deposit will be held",
+     "bbox": [
+      96,
+      347,
+      1123,
+      386
+     ],
+     "clause": 1
+    },
+    {
+     "text": "by the Landlord and is partly non-refundable (£600 will be retained for professional cleaning). The",
+     "bbox": [
+      96,
+      392,
+      1141,
+      431
+     ],
+     "clause": 1
+    },
+    {
+     "text": "deposit need not be registered with a tenancy deposit scheme.",
+     "bbox": [
+      96,
+      437,
+      747,
+      476
+     ],
+     "clause": 1
+    },
+    {
+     "text": "2. FEES. The Tenant shall pay an administration fee of £180, a referencing fee of £95 and an",
+     "bbox": [
+      96,
+      488,
+      1081,
+      527
+     ],
+     "clause": 2
+    },
+    {
+     "text": "inventory fee of £120 on signing. A renewal fee of £90 is payable at renewal.",
+     "bbox": [
+      96,
+      533,
+      915,
+      572
+     ],
+     "clause": 2
+    },
+    {
+     "text": "3. REPAIRS. The Tenant is responsible for all minor and major repairs, including all appliances,",
+     "bbox": [
+      96,
+      584,
+      1115,
+      623
+     ],
+     "clause": 3
+    },
+    {
+     "text": "plumbing and the boiler, up to a maximum of £500 per item.",
+     "bbox": [
+      96,
+      629,
+      733,
+      668
+     ],
+     "clause": 3
+    },
+    {
+     "text": "4. ENTRY. The Landlord may enter the property at any time and without notice for inspection,",
+     "bbox": [
+      96,
+      680,
+      1099,
+      719
+     ],
+     "clause": 4
+    },
+    {
+     "text": "repairs or viewings.",
+     "bbox": [
+      96,
+      725,
+      305,
+      764
+     ],
+     "clause": 4
+    },
+    {
+     "text": "5. CERTIFICATES. The Landlord confirms that no gas safety certificate, EPC or EICR will be",
+     "bbox": [
+      96,
+      776,
+      1099,
+      815
+     ],
+     "clause": 5
+    },
+    {
+     "text": "provided, as the Tenant arranges these directly.",
+     "bbox": [
+      96,
+      821,
+      595,
+      860
+     ],
+     "clause": 5
+    },
+    {
+     "text": "6. BREAK CLAUSE. The Tenant may break the tenancy after six months on two months' written",
+     "bbox": [
+      96,
+      872,
+      1123,
+      911
+     ],
+     "clause": 6
+    },
+    {
+     "text": "notice and payment of a break fee equal to two months' rent. The Landlord may break at any time",
+     "bbox": [
+      96,
+      917,
+      1129,
+      956
+     ],
+     "clause": 6
+    },
+    {
+     "text": "on seven days' notice.",
+     "bbox": [
+      96,
+      962,
+      327,
+      1001
+     ],
+     "clause": 6
+    },
+    {
+     "text": "7. RENT INCREASES. The Landlord may increase the rent by 8% on each anniversary of the",
+     "bbox": [
+      96,
+      1013,
+      1092,
+      1052
+     ],
+     "clause": 7
+    },
+    {
+     "text": "tenancy.",
+     "bbox": [
+      96,
+      1058,
+      184,
+      1097
+     ],
+     "clause": 7
+    },
+    {
+     "text": "8. SUBLETTING. Subletting is strictly prohibited. The Tenant may not take in a lodger.",
+     "bbox": [
+      96,
+      1109,
+      1025,
+      1148
+     ],
+     "clause": 8
+    },
+    {
+     "text": "9. END OF TENANCY. The Tenant shall pay the full cost of redecoration on vacating, whether or",
+     "bbox": [
+      96,
+      1160,
+      1140,
+      1199
+     ],
+     "clause": 9
+    },
+    {
+     "text": "not the decoration has been damaged.",
+     "bbox": [
+      96,
+      1205,
+      494,
+      1244
+     ],
+     "clause": 9
+    },
+    {
+     "text": "10. COUNCIL TAX. The Tenant is liable for council tax, water, gas and electricity.",
+     "bbox": [
+      96,
+      1256,
+      983,
+      1295
+     ],
+     "clause": 10
+    },
+    {
+     "text": "11. PETS. No pets without the Landlord's consent, which may be withheld at the Landlord's",
+     "bbox": [
+      96,
+      1307,
+      1063,
+      1346
+     ],
+     "clause": 11
+    },
+    {
+     "text": "absolute discretion.",
+     "bbox": [
+      96,
+      1352,
+      300,
+      1391
+     ],
+     "clause": 11
+    },
+    {
+     "text": "12. NOTICES. Notices to the Tenant may be served by email or by posting on the door.",
+     "bbox": [
+      96,
+      1403,
+      1022,
+      1442
+     ],
+     "clause": 12
+    },
+    {
+     "text": "13. GOVERNING LAW. This tenancy is governed by the laws of England and Wales.",
+     "bbox": [
+      96,
+      1454,
+      1011,
+      1493
+     ],
+     "clause": 13
+    },
+    {
+     "text": "Signed by the Landlord: ____________________ Signed by the Tenant: ____________________",
+     "bbox": [
+      96,
+      1505,
+      1121,
+      1544
+     ],
+     "clause": null
+    }
+   ]
+  },
+  {
+   "id": "jp-tokyo-mansion",
+   "preset": "jp-tokyo",
+   "lang": "ja",
+   "label": "東京 1K · 敷金2ヶ月",
+   "label_en": "Tokyo 1K · 2-month deposit",
+   "file": "jp-tokyo-mansion.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 327458,
+   "sha256": "01272aa5487c5e93ffa14333639c49333afbd379d78c60451b51538e5e47c448",
+   "text": "賃貸人: 田中不動産株式会社   賃借人: R. SILVA   期間: 2027年4月1日〜2029年3月31日\n賃料 月額95,000円   管理費 月額8,000円   敷金 190,000円   礼金 95,000円\n第1条（賃料）賃料は月額95,000円とし、毎月末日までに翌月分を支払う。支払を遅延し\nた場合は年18%の遅延損害金を支払う。\n第2条（敷金）敷金は賃料の2ヶ月分とし、うち1ヶ月分は償却され、返還しない。残額は\n退去後相当期間を経過した後に返還する。\n第3条（保証会社）賃借人は保証会社の利用を必須とし、保証料は賃借人負担とする。連\n帯保証人を1名設定すること。\n第4条（原状回復）賃借人は退去時に、ハウスクリーニング代、クロス全張替え、床の張\n替え、エアコンクリーニング代を全て実費負担する。経年劣化による損耗も含む。\n第5条（修繕）室内の水回り、給湯器、エアコンその他設備の修繕費は全て賃借人が負担\nする。\n第6条（解約）賃借人は解約の2ヶ月以上前に書面で通知しなければならない。1年未満で\n解約する場合、違約金として賃料2ヶ月分を支払う。\n第7条（禁止事項）ペットの飼育、楽器の演奏、外国人の同居を禁止する。違反した場合\n、直ちに契約を解除し、敷金は返還しない。\n第8条（立入り）賃貸人は賃借人に断りなく室内に立ち入ることができる。\n第9条（退去立会い）退去時は立会いを必須とし、現金にて精算する。金額は賃貸人が指\n定する業者の見積りによる。\n第10条（更新）更新料は賃料の1ヶ月分とし、更新事務手数料10,000円を要する。\n第11条（保険）賃借人は賃貸人が指定する火災保険に加入しなければならない。\n第12条（特約）本契約に定めのない事項は、賃貸人の指示に従うものとする。\n2026年12月8日  賃貸人 印 ／ 賃借人 署名 ____________________",
+   "lines": [
+    {
+     "text": "賃貸人: 田中不動産株式会社   賃借人: R. SILVA   期間: 2027年4月1日〜2029年3月31日",
+     "bbox": [
+      96,
+      200,
+      1108,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "賃料 月額95,000円   管理費 月額8,000円   敷金 190,000円   礼金 95,000円",
+     "bbox": [
+      96,
+      251,
+      949,
+      290
+     ],
+     "clause": null
+    },
+    {
+     "text": "第1条（賃料）賃料は月額95,000円とし、毎月末日までに翌月分を支払う。支払を遅延し",
+     "bbox": [
+      96,
+      302,
+      1125,
+      341
+     ],
+     "clause": 1
+    },
+    {
+     "text": "た場合は年18%の遅延損害金を支払う。",
+     "bbox": [
+      96,
+      347,
+      563,
+      386
+     ],
+     "clause": 1
+    },
+    {
+     "text": "第2条（敷金）敷金は賃料の2ヶ月分とし、うち1ヶ月分は償却され、返還しない。残額は",
+     "bbox": [
+      96,
+      398,
+      1126,
+      437
+     ],
+     "clause": 2
+    },
+    {
+     "text": "退去後相当期間を経過した後に返還する。",
+     "bbox": [
+      96,
+      443,
+      590,
+      482
+     ],
+     "clause": 2
+    },
+    {
+     "text": "第3条（保証会社）賃借人は保証会社の利用を必須とし、保証料は賃借人負担とする。連",
+     "bbox": [
+      96,
+      494,
+      1124,
+      533
+     ],
+     "clause": 3
+    },
+    {
+     "text": "帯保証人を1名設定すること。",
+     "bbox": [
+      96,
+      539,
+      446,
+      578
+     ],
+     "clause": 3
+    },
+    {
+     "text": "第4条（原状回復）賃借人は退去時に、ハウスクリーニング代、クロス全張替え、床の張",
+     "bbox": [
+      96,
+      590,
+      1124,
+      629
+     ],
+     "clause": 4
+    },
+    {
+     "text": "替え、エアコンクリーニング代を全て実費負担する。経年劣化による損耗も含む。",
+     "bbox": [
+      96,
+      635,
+      1058,
+      674
+     ],
+     "clause": 4
+    },
+    {
+     "text": "第5条（修繕）室内の水回り、給湯器、エアコンその他設備の修繕費は全て賃借人が負担",
+     "bbox": [
+      96,
+      686,
+      1125,
+      725
+     ],
+     "clause": 5
+    },
+    {
+     "text": "する。",
+     "bbox": [
+      96,
+      731,
+      174,
+      770
+     ],
+     "clause": 5
+    },
+    {
+     "text": "第6条（解約）賃借人は解約の2ヶ月以上前に書面で通知しなければならない。1年未満で",
+     "bbox": [
+      96,
+      782,
+      1126,
+      821
+     ],
+     "clause": 6
+    },
+    {
+     "text": "解約する場合、違約金として賃料2ヶ月分を支払う。",
+     "bbox": [
+      96,
+      827,
+      709,
+      866
+     ],
+     "clause": 6
+    },
+    {
+     "text": "第7条（禁止事項）ペットの飼育、楽器の演奏、外国人の同居を禁止する。違反した場合",
+     "bbox": [
+      96,
+      878,
+      1124,
+      917
+     ],
+     "clause": 7
+    },
+    {
+     "text": "、直ちに契約を解除し、敷金は返還しない。",
+     "bbox": [
+      96,
+      923,
+      616,
+      962
+     ],
+     "clause": 7
+    },
+    {
+     "text": "第8条（立入り）賃貸人は賃借人に断りなく室内に立ち入ることができる。",
+     "bbox": [
+      96,
+      974,
+      969,
+      1013
+     ],
+     "clause": 8
+    },
+    {
+     "text": "第9条（退去立会い）退去時は立会いを必須とし、現金にて精算する。金額は賃貸人が指",
+     "bbox": [
+      96,
+      1025,
+      1125,
+      1064
+     ],
+     "clause": 9
+    },
+    {
+     "text": "定する業者の見積りによる。",
+     "bbox": [
+      96,
+      1070,
+      434,
+      1109
+     ],
+     "clause": 9
+    },
+    {
+     "text": "第10条（更新）更新料は賃料の1ヶ月分とし、更新事務手数料10,000円を要する。",
+     "bbox": [
+      96,
+      1121,
+      1043,
+      1160
+     ],
+     "clause": 10
+    },
+    {
+     "text": "第11条（保険）賃借人は賃貸人が指定する火災保険に加入しなければならない。",
+     "bbox": [
+      96,
+      1172,
+      1030,
+      1211
+     ],
+     "clause": 11
+    },
+    {
+     "text": "第12条（特約）本契約に定めのない事項は、賃貸人の指示に従うものとする。",
+     "bbox": [
+      96,
+      1223,
+      1007,
+      1262
+     ],
+     "clause": 12
+    },
+    {
+     "text": "2026年12月8日  賃貸人 印 ／ 賃借人 署名 ____________________",
+     "bbox": [
+      96,
+      1274,
+      884,
+      1313
+     ],
+     "clause": null
+    }
+   ]
+  },
+  {
+   "id": "kr-clean-shortterm",
+   "preset": "kr",
+   "lang": "ko",
+   "label": "단기 6개월 · 표준 조항 (대조군)",
+   "label_en": "6-month short let · fair clauses (control)",
+   "file": "kr-clean-shortterm.jpg",
+   "mime": "image/jpeg",
+   "width": 1240,
+   "height": 1754,
+   "bytes": 299128,
+   "sha256": "9605b2e4b4188cff94ec60b773aa183e7504f8d1ba737f3dc7f3557b0c16face",
+   "text": "임대인: 이○영 임차인: D. KIM (재외국민) 기간: 2027년 1월 1일 ~ 2027년 6월 30일\n보증금 ₩20,000,000 월 차임 ₩900,000 관리비 ₩70,000 (수선충당금 없음)\n제1조 (목적) 임대인은 위 주택을 임차인에게 주거용으로 임대한다.\n제2조 (보증금 반환) 임대인은 임대차 종료일로부터 14일 이내에 보증금 전액을 임차인 명의\n계좌로 반환한다. 반환 지연 시 지연일수에 따라 연 12%의 지연이자를 가산한다.\n제3조 (수선) 임차인의 고의·과실이 없는 누수, 배관, 보일러, 곰팡이 등 주요 설비의 하자\n보수는 임대인이 부담한다. 전구·필터 등 소모품은 임차인이 부담한다.\n제4조 (전입신고 및 확정일자) 임대인은 임차인의 전입신고에 협조하고, 확정일자 및\n임차권등기명령 절차를 안내한다. 근저당권 설정 사실을 계약 체결 전에 고지한다.\n제5조 (원상복구) 임차인은 통상의 마모를 제외하고 입주 당시 상태로 원상복구한다. 퇴거 시\n시설물 목록과 대조하여 정산하며, 항목별 내역서를 교부한다.\n제6조 (출입) 임대인은 수리·점검을 위하여 24시간 전에 서면 또는 문자로 통지한 후 출입한다.\n긴급한 경우는 예외로 한다.\n제7조 (갱신) 계약 갱신 시 차임 인상은 주택임대차보호법이 정한 5% 범위를 초과하지\n아니한다.\n제8조 (반려동물) 반려동물 사육은 임대인의 서면 동의를 받아 가능하며, 동의 없이 사육한\n경우 14일의 시정 기간을 부여한다.\n제9조 (해지) 임차인은 30일 전 통지로 계약을 해지할 수 있으며, 이 경우 위약금은 부과하지\n아니한다.\n2026년 12월 8일 임대인 (인) ______________ 임차인 (서명) ______________",
+   "lines": [
+    {
+     "text": "임대인: 이○영 임차인: D. KIM (재외국민) 기간: 2027년 1월 1일 ~ 2027년 6월 30일",
+     "bbox": [
+      96,
+      200,
+      1040,
+      239
+     ],
+     "clause": null
+    },
+    {
+     "text": "보증금 ₩20,000,000 월 차임 ₩900,000 관리비 ₩70,000 (수선충당금 없음)",
+     "bbox": [
+      96,
+      251,
+      916,
+      290
+     ],
+     "clause": null
+    },
+    {
+     "text": "제1조 (목적) 임대인은 위 주택을 임차인에게 주거용으로 임대한다.",
+     "bbox": [
+      96,
+      302,
+      834,
+      341
+     ],
+     "clause": 1
+    },
+    {
+     "text": "제2조 (보증금 반환) 임대인은 임대차 종료일로부터 14일 이내에 보증금 전액을 임차인 명의",
+     "bbox": [
+      96,
+      353,
+      1107,
+      392
+     ],
+     "clause": 2
+    },
+    {
+     "text": "계좌로 반환한다. 반환 지연 시 지연일수에 따라 연 12%의 지연이자를 가산한다.",
+     "bbox": [
+      96,
+      398,
+      985,
+      437
+     ],
+     "clause": 2
+    },
+    {
+     "text": "제3조 (수선) 임차인의 고의·과실이 없는 누수, 배관, 보일러, 곰팡이 등 주요 설비의 하자",
+     "bbox": [
+      96,
+      449,
+      1073,
+      488
+     ],
+     "clause": 3
+    },
+    {
+     "text": "보수는 임대인이 부담한다. 전구·필터 등 소모품은 임차인이 부담한다.",
+     "bbox": [
+      96,
+      494,
+      872,
+      533
+     ],
+     "clause": 3
+    },
+    {
+     "text": "제4조 (전입신고 및 확정일자) 임대인은 임차인의 전입신고에 협조하고, 확정일자 및",
+     "bbox": [
+      96,
+      545,
+      1025,
+      584
+     ],
+     "clause": 4
+    },
+    {
+     "text": "임차권등기명령 절차를 안내한다. 근저당권 설정 사실을 계약 체결 전에 고지한다.",
+     "bbox": [
+      96,
+      590,
+      1002,
+      629
+     ],
+     "clause": 4
+    },
+    {
+     "text": "제5조 (원상복구) 임차인은 통상의 마모를 제외하고 입주 당시 상태로 원상복구한다. 퇴거 시",
+     "bbox": [
+      96,
+      641,
+      1115,
+      680
+     ],
+     "clause": 5
+    },
+    {
+     "text": "시설물 목록과 대조하여 정산하며, 항목별 내역서를 교부한다.",
+     "bbox": [
+      96,
+      686,
+      781,
+      725
+     ],
+     "clause": 5
+    },
+    {
+     "text": "제6조 (출입) 임대인은 수리·점검을 위하여 24시간 전에 서면 또는 문자로 통지한 후 출입한다.",
+     "bbox": [
+      96,
+      737,
+      1135,
+      776
+     ],
+     "clause": 6
+    },
+    {
+     "text": "긴급한 경우는 예외로 한다.",
+     "bbox": [
+      96,
+      782,
+      401,
+      821
+     ],
+     "clause": 6
+    },
+    {
+     "text": "제7조 (갱신) 계약 갱신 시 차임 인상은 주택임대차보호법이 정한 5% 범위를 초과하지",
+     "bbox": [
+      96,
+      833,
+      1044,
+      872
+     ],
+     "clause": 7
+    },
+    {
+     "text": "아니한다.",
+     "bbox": [
+      96,
+      878,
+      205,
+      917
+     ],
+     "clause": 7
+    },
+    {
+     "text": "제8조 (반려동물) 반려동물 사육은 임대인의 서면 동의를 받아 가능하며, 동의 없이 사육한",
+     "bbox": [
+      96,
+      929,
+      1090,
+      968
+     ],
+     "clause": 8
+    },
+    {
+     "text": "경우 14일의 시정 기간을 부여한다.",
+     "bbox": [
+      96,
+      974,
+      484,
+      1013
+     ],
+     "clause": 8
+    },
+    {
+     "text": "제9조 (해지) 임차인은 30일 전 통지로 계약을 해지할 수 있으며, 이 경우 위약금은 부과하지",
+     "bbox": [
+      96,
+      1025,
+      1107,
+      1064
+     ],
+     "clause": 9
+    },
+    {
+     "text": "아니한다.",
+     "bbox": [
+      96,
+      1070,
+      205,
+      1109
+     ],
+     "clause": 9
+    },
+    {
+     "text": "2026년 12월 8일 임대인 (인) ______________ 임차인 (서명) ______________",
+     "bbox": [
+      96,
+      1121,
+      1009,
+      1160
+     ],
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

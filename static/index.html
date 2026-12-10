@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeaseShield Voice — 계약서 스캔 · 독소조항 · 집주인 협의 통화</title>
+<meta name="description" content="Photograph a lease, see the poisonous clauses, and let a voice agent negotiate the addendum with the landlord on a real phone call.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<a class="skip" href="#scan">본문으로</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 17 16 8l10 9v9H6z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M11 26v-7h10v7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+    <div>
+      <strong>LeaseShield Voice</strong>
+      <span class="tagline">lease scan → red flags → a phone call that ends in an addendum</span>
+    </div>
+  </div>
+  <div class="topbar-actions">
+    <span class="chip" id="readerChip" title="계약서 판독 엔진">reader: …</span>
+    <span class="chip" id="twilioChip" title="Twilio 연결 상태">twilio: …</span>
+    <div class="lang-switch" role="group" aria-label="언어">
+      <button data-lang="ko" class="on">KO</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="ja">JA</button>
+      <button data-lang="es">ES</button>
+    </div>
+  </div>
+</header>
+
+<nav class="stepper" aria-label="진행 단계">
+  <ol>
+    <li data-step="scan" class="active"><b>1</b><span>스캔<small>Scan</small></span></li>
+    <li data-step="analysis"><b>2</b><span>독소조항<small>Findings</small></span></li>
+    <li data-step="call"><b>3</b><span>협의 통화<small>Voice call</small></span></li>
+    <li data-step="addendum"><b>4</b><span>특약서<small>Addendum</small></span></li>
+  </ol>
+</nav>
+
+<main>
+  <!-- ───────────────────────────── 1. SCAN ───────────────────────────── -->
+  <section id="scan" class="panel">
+    <div class="panel-head">
+      <h1>계약서를 찍으면, 독소조항부터 나옵니다</h1>
+      <p class="lede">사진·PDF·샘플 스캔을 올리면 조항을 나누고, 해당 국가의 실제 법령과 대조해 <b>HIGH RISK / NEGOTIABLE / STANDARD</b>로 표시합니다. 이어서 집주인·중개인과의 협의 통화까지 한 번에 진행됩니다.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="upload" class="tab on">📷 사진 · 문서 스캔</button>
+      <button role="tab" aria-selected="false" data-tab="paste" class="tab">⌨️ 텍스트 붙여넣기</button>
+    </div>
+
+    <div id="tab-upload" class="tabpane">
+      <div class="scan-grid">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button"
+             aria-label="계약서 사진 또는 PDF 업로드">
+          <input type="file" id="fileInput" accept="image/*,.pdf,application/pdf" capture="environment" hidden>
+          <svg class="dz-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="12" width="34" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 12l3-4h8l3 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <b>계약서 사진을 찍거나 파일을 끌어다 놓으세요</b>
+          <span>JPG · PNG · HEIC · PDF (최대 12MB) · 여러 장은 첫 페이지만</span>
+          <div class="dz-actions">
+            <button class="ghost" id="cameraBtn" type="button">📱 카메라로 촬영</button>
+            <button class="ghost" id="pickBtn" type="button">📁 파일 선택</button>
+          </div>
+          <small id="dzHint" class="muted">키 없이도 샘플 스캔으로 전체 흐름이 동작합니다.</small>
+        </div>
+
+        <div class="preset-col">
+          <label class="field">
+            <span>국가·도시 프리셋</span>
+            <select id="presetSelect"></select>
+          </label>
+          <div class="sample-strip" id="sampleStrip" aria-label="샘플 계약서"></div>
+          <p class="muted tiny">샘플은 실제 계약서처럼 렌더링한 스캔본입니다. 업로드 판독에 API 키가 없으면 이 스캔본이 OCR 경로를 대신합니다.</p>
+        </div>
+      </div>
+
+      <div id="scanProgress" class="scan-progress" hidden>
+        <div class="scan-steps">
+          <span data-s="upload">업로드</span><span data-s="ocr">OCR</span><span data-s="clauses">조항 분해</span><span data-s="statutes">법령 대조</span>
+        </div>
+        <div class="bar"><i></i></div>
+        <p class="muted" id="scanMeta"></p>
+      </div>
+      <div id="scanError" class="alert" hidden></div>
+    </div>
+
+    <div id="tab-paste" class="tabpane" hidden>
+      <label class="field">
+        <span>계약서 원문</span>
+        <textarea id="pasteText" rows="9" placeholder="제1조 (목적) …&#10;1. RENT. Tenant shall pay …"></textarea>
+      </label>
+      <div class="row">
+        <button class="primary" id="pasteAnalyze">분석하기</button>
+        <span class="muted tiny">조항 번호(제1조 / 第1条 / 1.)를 기준으로 분해합니다.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── 2. FINDINGS ─────────────────────────── -->
+  <section id="analysis" class="panel" hidden>
+    <div class="score-row">
+      <div class="score-card">
+        <div class="ring" id="riskRing"><span id="riskNum">—</span></div>
+        <div>
+          <b>서명 리스크</b>
+          <p class="muted tiny">독소조항·누락 보호조항 가중 합산</p>
+        </div>
+      </div>
+      <div class="stat"><b id="statHigh">0</b><span>독소조항<small>HIGH RISK</small></span></div>
+      <div class="stat"><b id="statNeg">0</b><span>협의 필요<small>NEGOTIABLE</small></span></div>
+      <div class="stat"><b id="statMissing">0</b><span>누락 보호<small>MISSING</small></span></div>
+      <div class="stat wide"><b id="statExposure">—</b><span>식별된 최대 노출액<small>estimated exposure</small></span></div>
+      <div class="eng-badge" id="engineBadge"></div>
+    </div>
+
+    <div class="doc-grid">
+      <div class="doc-preview">
+        <div class="doc-head">
+          <b>스캔 원문</b>
+          <span class="muted tiny" id="docMeta"></span>
+        </div>
+        <div class="page-wrap" id="pageWrap">
+          <img id="pageImg" alt="계약서 스캔">
+          <div id="pageBoxes"></div>
+        </div>
+        <div class="legend">
+          <span><i class="sw high"></i>독소조항</span><span><i class="sw neg"></i>협의 필요</span>
+        </div>
+      </div>
+
+      <div class="findings-col">
+        <div class="findings-head">
+          <h2>조항별 판정</h2>
+          <div class="filters">
+            <button class="chip-btn on" data-filter="all">전체</button>
+            <button class="chip-btn" data-filter="high">독소</button>
+            <button class="chip-btn" data-filter="negotiable">협의</button>
+            <label class="mini-check"><input type="checkbox" id="selectAll" checked> 협의 대상 전체 선택</label>
+          </div>
+        </div>
+        <div id="findings" class="findings"></div>
+        <div id="missingBlock" class="missing" hidden>
+          <h3>계약서에 아예 없는 보호조항 <small>missing protections</small></h3>
+          <div id="missingList" class="missing-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="start-bar" id="startBar" hidden>
+      <div><b id="selCount">0</b>개 조항 선택됨 <span class="muted tiny">· 통화에서 하나씩 법령 근거와 함께 협의합니다</span></div>
+      <button class="primary" id="openCall">📞 집주인·중개인과 협의 시작</button>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── 3. CALL ───────────────────────────── -->
+  <section id="call" class="panel" hidden>
+    <div class="panel-head tight">
+      <h2>협의 통화 <small class="muted">Live negotiation</small></h2>
+      <div class="call-controls">
+        <span class="chip" id="callModeChip">mode: —</span>
+        <span class="chip" id="callLangChip">lang: —</span>
+        <button class="ghost" id="interpBtn">🎧 통역사 합류</button>
+        <button class="ghost danger" id="endCallBtn">■ 통화 종료 · 특약서</button>
+      </div>
+    </div>
+
+    <div class="call-grid">
+      <div class="transcript-col">
+        <div class="call-head">
+          <div class="avatar">LS</div>
+          <div>
+            <b id="counterpartName">임대인</b>
+            <span class="muted tiny" id="counterpartRole">landlord / agent</span>
+          </div>
+          <div class="wave" id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div id="transcript" class="transcript" aria-live="polite"></div>
+
+        <div class="talkbar">
+          <button id="micBtn" class="mic" title="말하기">🎙</button>
+          <input id="talkInput" placeholder="임대인 역할로 말해 보세요 (예: 30일까지는 가능합니다)" autocomplete="off">
+          <button id="sendBtn" class="primary">보내기</button>
+          <button id="autoStepBtn" class="ghost" title="집주인 시뮬레이터가 한 마디">▶ 자동 1턴</button>
+          <button id="autoAllBtn" class="ghost" title="통화 전체를 자동 재생">⏩ 전체 자동</button>
+        </div>
+        <p class="muted tiny" id="micHint">마이크가 없어도 타이핑으로 동일한 ConversationRelay 경로를 사용합니다.</p>
+      </div>
+
+      <aside class="call-side">
+        <div class="side-block">
+          <h3>조항 협상 상태</h3>
+          <ul id="issueList" class="issue-list"></ul>
+        </div>
+        <div class="side-block">
+          <h3>실시간 법령 인용 <small>citations</small></h3>
+          <div id="citations" class="citations"><p class="muted tiny">상대가 버티면 해당 국가의 법 조항과 이의제기 경로를 즉시 인용합니다.</p></div>
+        </div>
+        <div class="side-block interp" id="interpBlock" hidden>
+          <h3>3자 통역 <small>interpreter relay</small></h3>
+          <div id="interpLines" class="interp-lines"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────── 4. ADDENDUM ─────────────────────────── -->
+  <section id="addendum" class="panel" hidden>
+    <div class="panel-head tight">
+      <h2>합의된 특약서 <small class="muted">Lease Addendum</small></h2>
+      <div class="call-controls">
+        <button class="ghost" id="dlMd">⬇ Markdown</button>
+        <button class="ghost" id="dlHtml">⬇ HTML</button>
+        <button class="ghost" id="newSession">＋ 새 계약서</button>
+      </div>
+    </div>
+    <div class="addendum-grid">
+      <div id="addendumPreview" class="addendum-preview"></div>
+      <aside class="call-side">
+        <div class="side-block">
+          <h3>요약</h3>
+          <ul id="addSummary" class="kv"></ul>
+        </div>
+        <div class="side-block">
+          <h3>구두 합의 기록 <small>verbatim + time</small></h3>
+          <ul id="addRecord" class="record"></ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>Twilio ConversationRelay · <code>/twiml/outbound</code> · <code>/twiml/inbound</code> · <code>/ws/conversation</code></span>
+    <span class="muted tiny">법률 자문이 아닙니다. 인용한 법령은 양측이 직접 확인할 수 있도록 함께 표시합니다.</span>
+  </footer>
+</main>
+
+<!-- call setup dialog -->
+<dialog id="callDialog">
+  <form method="dialog" class="dlg">
+    <h3>협의 통화 설정</h3>
+    <label class="field"><span>상대방 이름</span><input id="cpName" placeholder="예: 김 사장님 / Mr. Chen" value=""></label>
+    <label class="field"><span>연락처 <small class="muted">(실제 통화 시 E.164)</small></span><input id="cpPhone" placeholder="+821012345678"></label>
+    <label class="field"><span>통화 언어</span><select id="callLang"></select></label>
+    <div class="mode-pick">
+      <label><input type="radio" name="mode" value="auto" checked><b>자동 시연</b><span>집주인 시뮬레이터와 전체 통화</span></label>
+      <label><input type="radio" name="mode" value="live"><b>직접 말하기</b><span>내가 임대인 역할 (마이크/타이핑)</span></label>
+      <label><input type="radio" name="mode" value="twilio"><b>실제 전화</b><span>Twilio 아웃바운드 (자격증명 필요)</span></label>
+    </div>
+    <div class="dlg-actions">
+      <button value="cancel" class="ghost">취소</button>
+      <button id="startCallBtn" value="start" class="primary">통화 시작</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

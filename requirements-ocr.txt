@@ -1,0 +1,8 @@
+# Optional readers, on top of requirements.txt.
+#   PyMuPDF  -> text extraction from uploaded PDFs (+ page preview images)
+#   rapidocr -> local OCR for contract photos, no API key needed
+-r requirements.txt
+PyMuPDF>=1.24
+rapidocr-onnxruntime>=1.4
+pillow>=10
+numpy>=1.26
