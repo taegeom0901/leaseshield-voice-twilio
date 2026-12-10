@@ -153,13 +153,27 @@ async def api_scan(request: web.Request) -> web.Response:
             elif part.name == "sample_id":
                 sample_hint = (await part.text()).strip() or None
     else:
-        try:
-            payload = await request.json()
-        except json.JSONDecodeError:
-            return error("expected multipart upload or JSON body", 400)
-        preset = payload.get("preset")
-        lang = payload.get("lang")
-        sample_hint = payload.get("sample_id")
+        raw = await request.read()
+        is_json = ctype.startswith("application/json") or (
+            not ctype and raw.lstrip()[:1] in (b"{", b"[")
+        )
+        if is_json:
+            try:
+                payload = json.loads(raw.decode("utf-8")) if raw else {}
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                return error("expected multipart upload, raw image, or JSON body", 400)
+            if not isinstance(payload, dict):
+                return error("JSON body must be an object", 400)
+            preset = payload.get("preset")
+            lang = payload.get("lang")
+            sample_hint = payload.get("sample_id")
+        elif raw:
+            # A photo or PDF sent as the raw request body (curl --data-binary).
+            data = raw
+            filename = "upload"
+            content_type = ctype
+        else:
+            return error("no file received", 400, reason="empty_upload")
 
     if sample_hint and not data:
         sample = OCR.sample_by_id(sample_hint)

@@ -89,6 +89,27 @@ class ApiTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(body["analysis"]["jurisdiction"]["id"], "us-ca")
         self.assertTrue(body["scan"]["page_url"].startswith("/assets/samples/"))
 
+    async def test_raw_image_body_is_accepted(self):
+        with open("assets/samples/us-ca-shared.jpg", "rb") as fh:
+            data = fh.read()
+        resp = await self.client.post(
+            "/api/scan", data=data, headers={"Content-Type": "image/jpeg"}
+        )
+        self.assertEqual(resp.status, 200)
+        body = await resp.json()
+        self.assertTrue(body["ok"])
+        self.assertEqual(body["analysis"]["jurisdiction"]["id"], "us-ca")
+
+    async def test_malformed_json_is_a_400_not_a_traceback(self):
+        resp = await self.client.post(
+            "/api/scan",
+            data=b"{not json",
+            headers={"Content-Type": "application/json"},
+        )
+        self.assertEqual(resp.status, 400)
+        body = await resp.json()
+        self.assertFalse(body["ok"])
+
     async def test_pdf_upload_is_read_by_text_extraction(self):
         import pymupdf
 

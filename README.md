@@ -1,8 +1,11 @@
 # 🏠 LeaseShield Voice
 
-**Photograph a lease. See the poisonous clauses in red. Then let a voice agent
-argue them down with the landlord on a real phone call — and send back a signed
-addendum quoting what the landlord actually said, and when.**
+**Photograph a lease. A voice agent calls your landlord, cites local tenancy law live when pushed back, and turns timestamped verbal agreements into a signed-ready Lease Addendum.**
+
+**Unlike passive PDF-summary tools, it does not stop at explaining the clause — it negotiates it on a call, with the statute in hand and the landlord's own words on the record.**
+
+**Live demo:** _to be filled after the Render deploy — `https://<service>.onrender.com`_
+**Call:** _to be filled once the Twilio number is attached — `+1 …`_
 
 Built for the **Twilio Voice AI Hackathon — Track 1: The Voice AI Agent**
 (Twilio ConversationRelay). Global rental contracts, one phone call, one
@@ -231,7 +234,7 @@ with the reason and the install hint.
 | --- | --- | --- |
 | GET | `/api/config` | presets, sample scans, reader capabilities, Twilio status |
 | GET / POST | `/api/tools` | the call agent's tool schema / invoke one tool |
-| POST | `/api/scan` | multipart photo/PDF **or** `{sample_id}` → analysis + overlay boxes |
+| POST | `/api/scan` | multipart photo/PDF, a raw image/PDF body, **or** `{sample_id}` → analysis + overlay boxes |
 | POST | `/api/analyze` | pasted text → analysis |
 | POST | `/api/sessions` | open a negotiation for the selected clauses |
 | POST | `/api/sessions/{id}/turn` | one landlord utterance → agent reply + events |
@@ -285,14 +288,25 @@ call, the interpreter and the addendum all work offline.
 docker build -t leaseshield . && docker run -p 8080:8080 leaseshield
 ```
 
-`render.yaml` is a one-click blueprint (health check `/api/health`, Python env).
+`render.yaml` is a one-click blueprint (free plan, health check `/api/health`,
+Python 3.12). Free instances sleep after 15 idle minutes and take ~30 s to wake,
+so open the URL once before a judging session. The build installs the optional
+local OCR/PDF readers too; without them the bundled scans still work and
+`/api/config` says so.
+
+After the first successful deploy, put the service URL on the **Live demo** line at
+the top of this README and the Twilio number on the **Call** line.
+
+Measured on Python 3.12: 130 MB resident when idle, ~215 MB after a local-OCR scan, 5 s for a phone
+photo of a Korean lease. The free instance stays inside 512 MB; if the OCR build feels heavy, install
+only `requirements.txt` — bundled scans and PDF text still work, and `/api/config` reports it.
 
 ---
 
 ## Tests
 
 ```bash
-python3 -m unittest discover -t . -s tests     # 149 tests
+python3 -m unittest discover -t . -s tests     # 151 tests
 python3 tools/verify_flow.py                    # headless Chromium, 0 console errors
 ```
 
@@ -354,7 +368,7 @@ static/                   dashboard (no build step)
 assets/samples/           six generated lease scans + manifest
 tools/make_samples.py     regenerates the scans
 tools/verify_flow.py      headless end-to-end check
-tests/                    145 unit + integration tests
+tests/                    151 unit + integration tests
 docs/screens/             dashboard screenshots
 ```
 
