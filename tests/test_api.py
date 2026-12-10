@@ -225,6 +225,39 @@ class ApiTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(resp.status, 503)
         self.assertEqual((await resp.json())["error"], "twilio_not_configured")
 
+    # ------------------------------------------------------------ tools
+
+    async def test_tool_schema_endpoint(self):
+        resp = await self.client.get("/api/tools")
+        data = await resp.json()
+        self.assertEqual(data["count"], 4)
+
+    async def test_tool_call_agree_term(self):
+        scan, data = await self.make_session()
+        sid = data["session"]["id"]
+        rule_id = data["session"]["plans"][0]["rule_id"]
+        resp = await self.client.post(
+            "/api/tools",
+            json={
+                "name": "agree_term",
+                "session_id": sid,
+                "arguments": {
+                    "rule_id": rule_id,
+                    "outcome": "compromised",
+                    "term": "deposit_return_days",
+                    "value": 21,
+                    "excerpt": "21일까지 가능합니다.",
+                },
+            },
+        )
+        body = await resp.json()
+        self.assertTrue(body["ok"])
+        self.assertEqual(body["result"]["values"]["deposit_return_days"], 21)
+
+    async def test_tool_call_unknown(self):
+        resp = await self.client.post("/api/tools", json={"name": "nope"})
+        self.assertEqual(resp.status, 400)
+
     # ------------------------------------------------------------ WebSocket
 
     async def test_conversation_ws_speaks_conversation_relay(self):

@@ -520,14 +520,22 @@ def _tidy(text: str) -> str:
 
 
 def _citation(plan: dict, jur: dict, lang: str) -> dict:
-    stat = plan.get("statute") or {}
+    """The agent's citation is a tool call, so the wording and the forum come
+    from the same place the dashboard badges do."""
+    from . import tools as TOOLS
+
+    try:
+        quoted = TOOLS.quote_statute({"rule_id": plan["rule_id"], "lang": lang}, jur=jur)
+    except TOOLS.ToolError:
+        stat = plan.get("statute") or {}
+        quoted = {"cite": stat.get("cite", ""), "plain": stat.get("plain", ""), "url": stat.get("url", ""), "forum": ""}
     return {
         "type": "citation",
         "rule_id": plan["rule_id"],
-        "cite": stat.get("cite", ""),
-        "plain": stat.get("plain", ""),
-        "url": stat.get("url", ""),
-        "forum": (jur.get("escalation") or {}).get(lang, ""),
+        "cite": quoted["cite"],
+        "plain": quoted["plain"],
+        "url": quoted.get("url", ""),
+        "forum": quoted.get("forum", ""),
     }
 
 

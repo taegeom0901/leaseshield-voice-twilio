@@ -35,6 +35,7 @@ from . import lease_engine as E
 from . import negotiation as N
 from . import ocr as OCR
 from . import relay_protocol as P
+from . import tools as TOOLS
 from . import twiml as T
 from .broker import BROKER
 from .store import STORE
@@ -212,6 +213,30 @@ async def api_scan(request: web.Request) -> web.Response:
             },
         }
     )
+
+
+async def api_tools(request: web.Request) -> web.Response:
+    """The tool surface the call agent can invoke (schema only)."""
+    return json_response({"ok": True, **TOOLS.schemas()})
+
+
+async def api_tool_call(request: web.Request) -> web.Response:
+    """Invoke one tool — used by the dashboard and by tests."""
+    try:
+        payload = await request.json()
+    except json.JSONDecodeError:
+        return error("invalid JSON", 400)
+    name = payload.get("name")
+    if not name:
+        return error("tool name is required", 400)
+    session = STORE.get_session(payload.get("session_id", "")) if payload.get("session_id") else None
+    jur = J.get(session["jurisdiction"]) if session else (J.maybe_get(payload.get("jurisdiction")) if payload.get("jurisdiction") else None)
+    analysis = STORE.get_analysis(session["analysis_id"]) if session else None
+    try:
+        result = TOOLS.call(name, payload.get("arguments") or {}, session, jur, analysis)
+    except TOOLS.ToolError as exc:
+        return error(str(exc), 400)
+    return json_response({"ok": True, "tool": name, "result": result})
 
 
 async def api_scan_page(request: web.Request) -> web.Response:
@@ -770,6 +795,8 @@ def create_app() -> web.Application:
     app = web.Application(client_max_size=16 * 1024 * 1024)
     app.router.add_get("/", index)
     app.router.add_get("/api/health", api_health)
+    app.router.add_get("/api/tools", api_tools)
+    app.router.add_post("/api/tools", api_tool_call)
     app.router.add_get("/api/config", api_config)
     app.router.add_post("/api/scan", api_scan)
     app.router.add_get("/api/scan/{token}/page/{index}", api_scan_page)

@@ -107,6 +107,12 @@ path and the phone path cannot drift apart.
 | app → Twilio | `play`, `sendDigits`, `end` (`handoffData`) | `relay_protocol` |
 | app → Twilio | `error` | unknown/malformed frames are rejected without dropping the call |
 
+**Tool calling.** The agent does not reach into modules directly: four typed
+tools (`quote_statute`, `agree_term`, `draft_addendum`, `warm_transfer`) in
+`src/tools.py` are what the citation badges, the recorded agreements and the
+addendum come from. `GET /api/tools` publishes the schema; `POST /api/tools`
+invokes one.
+
 TwiML is built and **validated as XML** before it leaves the server
 (`src/twiml.py`, tested): `<Connect><ConversationRelay url=… language=…
 ttsProvider=… transcriptionProvider=… interruptible="true" dtmfDetection="true">
@@ -224,6 +230,7 @@ with the reason and the install hint.
 | Method | Path | Purpose |
 | --- | --- | --- |
 | GET | `/api/config` | presets, sample scans, reader capabilities, Twilio status |
+| GET / POST | `/api/tools` | the call agent's tool schema / invoke one tool |
 | POST | `/api/scan` | multipart photo/PDF **or** `{sample_id}` → analysis + overlay boxes |
 | POST | `/api/analyze` | pasted text → analysis |
 | POST | `/api/sessions` | open a negotiation for the selected clauses |
@@ -285,7 +292,7 @@ docker build -t leaseshield . && docker run -p 8080:8080 leaseshield
 ## Tests
 
 ```bash
-python3 -m unittest discover -t . -s tests     # 131 tests
+python3 -m unittest discover -t . -s tests     # 148 tests
 python3 tools/verify_flow.py                    # headless Chromium, 0 console errors
 ```
 
@@ -298,6 +305,8 @@ python3 tools/verify_flow.py                    # headless Chromium, 0 console e
   `last` semantics, token limits, TwiML validity and escaping.
 * `tests/test_addendum.py` — placeholder rendering per language, counts, hash,
   verbal record, HTML escaping, scan layer + box mapping.
+* `tests/test_tools.py` — the agent's tool layer: statute quoting, agreement
+  recording with verbatim, addendum drafting, warm transfer, error paths.
 * `tests/test_api.py` — HTTP + WebSocket against the real app: scan (bundled,
   upload, local OCR), sessions, full simulated call, addendum, TwiML, 503 without
   Twilio credentials, live event stream.
@@ -345,7 +354,7 @@ static/                   dashboard (no build step)
 assets/samples/           six generated lease scans + manifest
 tools/make_samples.py     regenerates the scans
 tools/verify_flow.py      headless end-to-end check
-tests/                    131 unit + integration tests
+tests/                    145 unit + integration tests
 docs/screens/             dashboard screenshots
 ```
 
